@@ -1,0 +1,28 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.service-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+.college-logo {
+  position: fixed;
+  bottom: 15px;
+  right: 15px;
+  z-index: 999;
+}
+
+.college-logo img {
+  width: 80px;
+  opacity: 0.9;
+}
+.college-logo img:hover {
+  opacity: 1;
+  transform: scale(1.05);
+  transition: 0.2s;
+}

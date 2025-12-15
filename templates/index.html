@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="row align-items-center mb-5">
+  <div class="col-md-6">
+    <h1 class="fw-bold">Find Trusted Local Services in Chennai</h1>
+    <p class="text-muted">
+      Plumbers, electricians, tutors, mechanics — all near your area.
+    </p>
+  </div>
+  <div class="col-md-6 text-center">
+    <img src="https://cdn-icons-png.flaticon.com/512/3063/3063822.png"
+         width="250" class="img-fluid">
+  </div>
+</div>
+
+<div class="card p-4 shadow-sm">
+  <form action="/services" class="row g-3">
+    <div class="col-md-5">
+      <select name="category" class="form-select">
+        <option value="">Select Service</option>
+        <option>Plumber</option>
+        <option>Electrician</option>
+        <option>Mechanic</option>
+        <option>Tutor</option>
+      </select>
+    </div>
+
+    <div class="col-md-5">
+      <select name="area" class="form-select">
+        <option value="">Select Area</option>
+        <option>T Nagar</option>
+        <option>Anna Nagar</option>
+        <option>Velachery</option>
+        <option>Adyar</option>
+      </select>
+    </div>
+
+    <div class="col-md-2">
+      <button class="btn btn-primary w-100">Search</button>
+    </div>
+  </form>
+</div>
+
+{% endblock %}

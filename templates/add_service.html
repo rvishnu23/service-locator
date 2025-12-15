@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="row justify-content-center">
+  <div class="col-md-6">
+    <div class="card p-4 shadow-sm">
+      <h4 class="mb-3">Add Your Service</h4>
+
+      <form method="POST">
+        <input class="form-control mb-2" name="service_name" placeholder="Service Name">
+        <input class="form-control mb-2" name="category" placeholder="Category">
+        <input class="form-control mb-2" name="area" placeholder="Area">
+        <input class="form-control mb-2" name="phone" placeholder="Phone Number">
+        <textarea class="form-control mb-3" name="description" placeholder="Description"></textarea>
+        <button class="btn btn-primary w-100">Submit</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
